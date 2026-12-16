@@ -223,12 +223,7 @@ aluminium-can-manufacturing-analytics/
 ├── power-bi/
 │   ├── Aluminium_Can_Manufacturing.pbix
 │   └── PowerBI_DAX_Measures.txt
-│
-├── documentation/
-│   └── PowerBI_Guide.md
-│
-└── screenshots/
-    └── dashboard_overview.png
+
 ```
 
 ---
