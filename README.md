@@ -1,6 +1,4 @@
 
-Manufacturing performance analysis using SQL Server and Power Bi, covering production efficiency, quality, downtime, OEE and sustainability opportunities
-
 <h1 align="center">Aluminium Can Manufacturing Analytics</h1>
 
 <p align="center">
@@ -258,9 +256,13 @@ aluminium-can-manufacturing-analytics/
 
 ---
 
+---
+
 ## Author
 
 **Joecliff Ayibabrakemi Wilson**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joecliff-wilson/)
 
 **Project:** Aluminium Can Manufacturing Analytics
 
