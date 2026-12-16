@@ -200,9 +200,8 @@ The Power BI dashboard provides an interactive overview of manufacturing perform
 - OEE and its individual components
 - Time-based performance trends
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+<img width="605" height="337" alt="Screenshot 2026-12-16 145537" src="https://github.com/user-attachments/assets/9276879d-b78a-45d0-ad4a-eee955dfedb6" />
 
-> Dashboard screenshots are available in the [`screenshots/`](screenshots/) folder.
 
 ---
 
