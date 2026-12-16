@@ -1,4 +1,4 @@
-# aluminium-can-manufacturing-analytics
+
 Manufacturing performance analysis using SQL Server and Power Bi, covering production efficiency, quality, downtime, OEE and sustainability opportunities
 
 <h1 align="center">Aluminium Can Manufacturing Analytics</h1>
@@ -153,3 +153,116 @@ Production downtime totalled **269.99 hours**. The recorded event analysis ident
 > Event-level downtime records should be reconciled with production-level downtime before treating the category breakdown as a complete explanation of total downtime.
 
 ---
+
+> **Note:** Event-level downtime records should be reconciled with production-level downtime before treating the category breakdown as a complete explanation of total downtime.
+
+---
+
+## 7. Sustainability and UN Sustainable Development Goals
+
+This project supports the exploration of manufacturing improvements aligned with the following SDGs:
+
+| SDG | Focus Area | How This Project Contributes |
+|-----|------------|------------------------------|
+| **SDG 9** – Industry, Innovation and Infrastructure | Performance analytics | Identify production inefficiencies, monitor OEE and operational KPIs, and support continuous improvement through data-driven decisions |
+| **SDG 12** – Responsible Consumption and Production | Waste reduction | Identify opportunities to reduce rejected cans and aluminium waste, recommend controlled scrap recovery and recycling, and monitor material consumption and production efficiency |
+| **SDG 7** – Affordable and Clean Energy | Energy efficiency | Recommend energy-efficiency monitoring across production lines and establish energy consumption per 1,000 good cans as a potential KPI |
+| **SDG 13** – Climate Action | Emissions monitoring | Recommend monitoring production-related energy consumption and associated emissions, and support future initiatives to reduce the environmental footprint of manufacturing |
+
+> [!IMPORTANT]
+> Energy consumption, carbon emissions and actual recycling performance were **not measured** in this dataset. These are proposed areas for future analysis.
+
+---
+
+## 8. Business Recommendations
+
+Based on the findings, the following actions are recommended:
+
+| # | Recommendation | Action |
+|---|----------------|--------|
+| 1 | **Improve production efficiency** | Investigate production shortfalls and machine performance losses to improve output |
+| 2 | **Strengthen preventive maintenance** | Analyse recurring mechanical failures and establish maintenance priorities |
+| 3 | **Reduce product rejection** | Investigate defect patterns by production line, shift and product |
+| 4 | **Improve material utilisation** | Measure aluminium scrap generation and implement controlled recycling processes |
+| 5 | **Monitor energy efficiency** | Introduce energy consumption KPIs to assess resource efficiency |
+| 6 | **Strengthen performance monitoring** | Use interactive dashboards to track manufacturing KPIs and support continuous improvement |
+
+---
+
+## 9. Power BI Dashboard
+
+The Power BI dashboard provides an interactive overview of manufacturing performance, including:
+
+- Production versus target
+- Production performance by line and shift
+- Rejection rate analysis
+- Downtime by event category
+- OEE and its individual components
+- Time-based performance trends
+
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+> Dashboard screenshots are available in the [`screenshots/`](screenshots/) folder.
+
+---
+
+## 10. Project Structure
+
+```text
+aluminium-can-manufacturing-analytics/
+│
+├── README.md
+│
+├── data/
+│   ├── production.csv
+│   ├── quality_inspections.csv
+│   ├── downtime_events.csv
+│   ├── material_transactions.csv
+│   └── machine_master.csv
+│
+├── sql/
+│   └── SQL_Exercises_and_Solutions.sql
+│
+├── power-bi/
+│   ├── Aluminium_Can_Manufacturing.pbix
+│   └── PowerBI_DAX_Measures.txt
+│
+├── documentation/
+│   └── PowerBI_Guide.md
+│
+└── screenshots/
+    └── dashboard_overview.png
+```
+
+---
+
+## 11. Skills Demonstrated
+
+- SQL querying and data analysis
+- Data cleaning and transformation
+- Relational data modelling
+- Power BI dashboard development
+- DAX calculations and KPI monitoring
+- Manufacturing performance analysis
+- Root-cause investigation
+- Business insight generation
+- Sustainability-focused recommendations
+
+---
+
+## 12. Project Disclaimer
+
+> [!NOTE]
+> This is an independent portfolio project developed using **synthetic manufacturing data** for educational and professional development purposes.
+>
+> The findings are illustrative and should not be interpreted as actual performance figures or operational insights from GZ Industries.
+
+---
+
+## Author
+
+**Joecliff Ayibabrakemi Wilson**
+
+**Project:** Aluminium Can Manufacturing Analytics
+
+**Tools:** ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
